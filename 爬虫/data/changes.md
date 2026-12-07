@@ -1,5 +1,333 @@
 # 变化记录
 
+## 2026-12-07T04:51Z
+
+- Common App 要求总表：306 处变化。
+  - 新增：Alaska Bible College｜RD｜Rolling
+  - 新增：Alaska Pacific University｜RD｜Rolling
+  - 新增：Anatolia American University｜RD｜2027-05-15
+  - 新增：Azusa Pacific University｜RD｜Rolling
+  - 新增：Benedict College - Columbia, SC｜RD｜2027-06-30
+  - 新增：Bowling Green State Universit｜EA｜2027-02-18
+  - 新增：Bowling Green State Universit｜RD｜Rolling
+  - 新增：Carnegie Mellon University in Qata｜ED｜2026-11-01
+  - 新增：Carnegie Mellon University in Qata｜RD｜2027-01-15
+  - 新增：Carolina University｜RD｜2027-07-29
+  - 新增：Central State University｜RD｜Rolling
+  - 新增：Colorado State University Puebl｜RD｜Rolling
+  - 新增：Columbus College of Art & Desi｜RD｜Rolling
+  - 新增：Concordia College at Moorhea｜RD｜Rolling
+  - 新增：EHL Hospitality Business School｜RD｜Rolling
+  - 新增：Fayetteville State University｜RD｜2027-04-03
+  - 新增：Florida Memorial University｜EA｜2026-11-01
+  - 新增：Florida Memorial University｜RD｜Rolling
+  - 新增：Heritage University｜RD｜2027-07-26
+  - 新增：ICN Business School｜RD｜Rolling
+  - 新增：Illinois Eastern Community College｜RD｜Rolling
+  - 新增：Kaskaskia College｜RD｜Rolling
+  - 新增：Kentucky State University｜RD｜Rolling
+  - 新增：Kuyper College｜RD｜2026-12-11
+  - 新增：LAU New York｜RD｜Rolling
+  - 新增：LSU New Orleans｜RD｜Rolling
+  - 新增：Milwaukee Institute of Art & Desig｜EA｜2026-12-01
+  - 新增：Milwaukee Institute of Art & Desig｜RD｜2027-02-15
+  - 新增：Mount Vernon Nazarene Universit｜RD｜2027-07-26
+  - 新增：New Jersey Institute of Technolog｜EA｜2026-11-15
+  - 新增：New Jersey Institute of Technolog｜EAII｜2026-12-15
+  - 新增：New Jersey Institute of Technolog｜RD｜Rolling
+  - 新增：North American University｜RD｜2027-07-28
+  - 新增：North Greenville University｜RD｜Rolling
+  - 新增：Prairie State College｜RD｜Rolling
+  - 新增：Queen's University, Canada｜RD｜Rolling
+  - 新增：SUNY Brockport｜RD｜Rolling
+  - 新增：SUNY Geneseo｜EA｜2026-11-15
+  - 新增：SUNY Geneseo｜RD｜2027-03-01
+  - 新增：Saint Joseph's College of Main｜EA｜2026-11-15
+  - 新增：Saint Joseph's College of Main｜RD｜Rolling
+  - 新增：Saint Louis University-Madrid｜RD｜Rolling
+  - 新增：Saint Mary's College of Californ｜EA｜2026-11-01
+  - 新增：Saint Mary's College of Californ｜RD｜2027-01-15
+  - 新增：Saint Mary-of-the-Woods Colle｜RD｜Rolling
+  - 新增：Shanghai Jiao Tong University｜EA｜2026-11-01
+  - 新增：Shanghai Jiao Tong University｜RD｜Rolling
+  - 新增：Southeast Missouri State Universit｜RD｜Rolling
+  - 新增：Southeastern Illinois College｜RD｜Rolling
+  - 新增：Taejae University｜EA｜2026-12-21
+  - 新增：Taejae University｜RD｜2026-11-07
+  - 新增：Texas A&M University at Galvesto｜RD｜2027-05-01
+  - 新增：Texas A&M University-Victoria｜RD｜Rolling
+  - 新增：Ulster University｜RD｜Rolling
+  - 新增：Universidad Carlos III de Madrid｜RD｜Rolling
+  - 新增：Universidad Privada Boliviana｜RD｜2026-11-01
+  - 新增：University of Bath｜RD｜Rolling
+  - 新增：University of Glasgow｜RD｜Rolling
+  - 新增：University of Mary｜RD｜Rolling
+  - 新增：University of Michigan-Dearborn｜RD｜Rolling
+  - 新增：University of Michigan-Flint｜RD｜Rolling
+  - 新增：University of Missouri-Kansas City｜RD｜Rolling
+  - 新增：University of Nebraska-Lincoln｜RD｜Rolling
+  - 新增：University of Nevada-Reno｜RD｜2027-04-07
+  - 新增：University of Wisconsin-Eau Claire｜RD｜Rolling
+  - 新增：University of Wisconsin-Madison｜EA｜2026-11-01
+  - 新增：University of Wisconsin-Madison｜RD｜2027-01-15
+  - 新增：University of Wisconsin-Milwaukee｜RD｜Rolling
+  - 新增：University of Wisconsin-Whitewater｜RD｜Rolling
+  - 新增：University of the Ozarks｜RD｜Rolling
+  - 新增：Waubonsee Community College｜RD｜Rolling
+  - 新增：West Virginia State University｜RD｜Rolling
+  - 新增：Yale University｜RD｜2027-01-02
+  - 新增：Yale University｜REA｜2026-11-01
+  - 新增：York College of Pennsylvania｜ED｜2026-11-01
+  - 新增：York College of Pennsylvania｜RD｜Rolling
+  - 新增：York County Community Colleg｜RD｜Rolling
+  - 新增：Youngstown State University｜RD｜Rolling
+  - 新增：Zane State College｜RD｜Rolling
+  - 新增：Zaytuna College｜EA｜2026-10-31
+  - 新增：Zaytuna College｜RD｜2027-01-31
+  - 删除：AMDA College of the Performing Arts｜RD｜原为 Rolling
+  - 删除：AMDA The American Musical and Dramatic Academy｜RD｜原为 Rolling
+  - 删除：Albany College of Pharmacy and Health Sciences｜EA｜原为 2026-11-15
+  - 删除：Albany College of Pharmacy and Health Sciences｜RD｜原为 2027-02-01
+  - 删除：American College of the Mediterranean (ACM)｜EA｜原为 2027-01-06
+  - 删除：American College of the Mediterranean (ACM)｜RD｜原为 2027-05-05
+  - 删除：Anglo-American University in Prague｜RD｜原为 Rolling
+  - 删除：Augustana University (South Dakota)｜RD｜原为 Rolling
+  - 删除：Bowling Green State University｜EA｜原为 2027-02-18
+  - 删除：Bowling Green State University｜RD｜原为 Rolling
+  - 删除：California Institute of Technology (Caltech)｜RD｜原为 2027-01-04
+  - 删除：California Institute of Technology (Caltech)｜REA｜原为 2026-11-01
+  - 删除：Carnegie Mellon University in Qatar｜ED｜原为 2026-11-01
+  - 删除：Carnegie Mellon University in Qatar｜RD｜原为 2027-01-15
+  - 删除：Central Connecticut State University｜RD｜原为 2027-05-01
+  - 删除：Charles R. Drew University of Medicine and Science｜RD｜原为 Rolling
+  - 删除：Cheyney University of Pennsylvania｜RD｜原为 Rolling
+  - 删除：Colorado State University Pueblo｜RD｜原为 Rolling
+  - 删除：Columbus College of Art & Design｜RD｜原为 Rolling
+  - 删除：Community College of Baltimore County｜RD｜原为 Rolling
+  - 删除：Concordia College at Moorhead｜RD｜原为 Rolling
+  - 删除：Cooper Union for the Advancement of Science & Art｜RD｜原为 2027-01-05
+  - 删除：East Stroudsburg University of Pennsylvania｜RD｜原为 Rolling
+  - 删除：Eastern Connecticut State University｜RD｜原为 Rolling
+  - 删除：Florida Agricultural & Mechanical University (FAMU)｜EA｜原为 2026-11-01
+  - 删除：Florida Agricultural & Mechanical University (FAMU)｜RD｜原为 2027-02-01
+  - 删除：Franciscan Missionaries of Our Lady University (FranU)｜EA｜原为 2026-11-01
+  - 删除：Franciscan Missionaries of Our Lady University (FranU)｜RD｜原为 Rolling
+  - 删除：Franklin W. Olin College of Engineering｜RD｜原为 2026-12-15
+  - 删除：Harrisburg University of Science and Technology｜RD｜原为 Rolling
+  - 删除：Hope College｜EA｜原为 2026-11-01
+  - 删除：Hope College｜EAII｜原为 2026-12-15
+  - 删除：Hope College｜RD｜原为 Rolling
+  - 删除：Hult International Business School – U.S, U.K, Dubai｜RD｜原为 2026-11-01
+  - 删除：IE University - Madrid Campus and Segovia Campus｜RD｜原为 Rolling
+  - 删除：Illinois Eastern Community Colleges｜RD｜原为 Rolling
+  - 删除：Indiana University Bloomington - Flagship Campus｜EA｜原为 2026-11-01
+  - 删除：Indiana University Bloomington - Flagship Campus｜RD｜原为 2027-02-01
+  - 删除：Indiana Wesleyan University (Marion)｜RD｜原为 Rolling
+  - 删除：Inter American University of Puerto Rico｜RD｜原为 2027-05-31
+  - 删除：Johnson & Wales University-Charlotte｜EA｜原为 2026-11-01
+  - 删除：Johnson & Wales University-Charlotte｜EAII｜原为 2027-01-03
+  - 删除：Johnson & Wales University-Charlotte｜RD｜原为 2027-03-01
+  - 删除：Johnson & Wales University-Providence｜EA｜原为 2026-11-01
+  - 删除：Johnson & Wales University-Providence｜EAII｜原为 2027-01-03
+  - 删除：Johnson & Wales University-Providence｜RD｜原为 2027-03-01
+  - 删除：Keiser University Flagship Campus - West Palm Beach Florida｜RD｜原为 Rolling
+  - 删除：Kutztown University of Pennsylvania｜RD｜原为 Rolling
+  - 删除：Lebanese American University - LAU｜RD｜原为 2026-11-01
+  - 删除：List College The Jewish Theological Seminary｜EA｜原为 2027-01-03
+  - 删除：List College The Jewish Theological Seminary｜ED｜原为 2026-11-01
+  - 删除：List College The Jewish Theological Seminary｜EDII｜原为 2027-01-03
+  - 删除：List College The Jewish Theological Seminary｜RD｜原为 2027-02-01
+  - 删除：Louisiana State University A&M-Baton Rouge｜RD｜原为 Rolling
+  - 删除：Massachusetts College of Art and Design｜EA｜原为 2026-12-01
+  - 删除：Massachusetts College of Art and Design｜RD｜原为 2027-02-15
+  - 删除：Massachusetts College of Liberal Arts｜EA｜原为 2026-12-01
+  - 删除：Massachusetts College of Liberal Arts｜RD｜原为 2027-03-01
+  - 删除：Massachusetts College of Pharmacy and Health Sciences｜EA｜原为 2026-11-01
+  - 删除：Massachusetts College of Pharmacy and Health Sciences｜EAII｜原为 2026-12-01
+  - 删除：Massachusetts College of Pharmacy and Health Sciences｜RD｜原为 2027-02-01
+  - 删除：Metropolitan State University of Denver (MSU Denver)｜RD｜原为 Rolling
+  - 删除：Milwaukee Institute of Art & Design｜EA｜原为 2026-12-01
+  - 删除：Milwaukee Institute of Art & Design｜RD｜原为 2027-02-15
+  - 删除：Minneapolis College of Art and Design｜EA｜原为 2026-12-01
+  - 删除：Minneapolis College of Art and Design｜EAII｜原为 2027-02-15
+  - 删除：Minneapolis College of Art and Design｜RD｜原为 2027-04-01
+  - 删除：Missouri University of Science and Technology｜RD｜原为 Rolling
+  - 删除：Mount Saint Mary's University Los Angeles｜EA｜原为 2026-12-01
+  - 删除：Mount Saint Mary's University Los Angeles｜RD｜原为 Rolling
+  - 删除：Mount Vernon Nazarene University｜RD｜原为 2027-07-26
+  - 删除：New England Institute of Technology｜RD｜原为 Rolling
+  - 删除：New Jersey Institute of Technology｜EA｜原为 2026-11-15
+  - 删除：New Jersey Institute of Technology｜EAII｜原为 2026-12-15
+  - 删除：New Jersey Institute of Technology｜RD｜原为 Rolling
+  - 删除：New Mexico Institute of Mining and Technology｜RD｜原为 2027-07-26
+  - 删除：New York Institute of Technology (NYIT)｜RD｜原为 Rolling
+  - 删除：New York School of Career and Applied Studies of Touro University｜RD｜原为 2027-06-28
+  - 删除：Oberlin College of Arts and Sciences｜EA｜原为 2026-11-01
+  - 删除：Oberlin College of Arts and Sciences｜ED｜原为 2026-11-01
+  - 删除：Oberlin College of Arts and Sciences｜EDII｜原为 2027-01-05
+  - 删除：Oberlin College of Arts and Sciences｜RD｜原为 2027-01-15
+  - 删除：Ole Miss - The University of Mississippi｜RD｜原为 Rolling
+  - 删除：Pennsylvania College of Art & Design｜RD｜原为 Rolling
+  - 删除：Pennsylvania College of Technology｜RD｜原为 Rolling
+  - 删除：Richmond The American International University in London｜RD｜原为 Rolling
+  - 删除：Rose-Hulman Institute of Technology｜EA｜原为 2026-11-01
+  - 删除：Rose-Hulman Institute of Technology｜RD｜原为 2027-02-01
+  - 删除：SKEMA Business School - US Campus｜EA｜原为 2026-11-01
+  - 删除：SKEMA Business School - US Campus｜RD｜原为 2027-02-01
+  - 删除：SUNY Alfred State College of Technology｜RD｜原为 Rolling
+  - 删除：SUNY College at Brockport｜RD｜原为 Rolling
+  - 删除：SUNY College at Geneseo｜EA｜原为 2026-11-15
+  - 删除：SUNY College at Geneseo｜RD｜原为 2027-03-01
+  - 删除：SUNY College of Environmental Science & Forestry｜EA｜原为 2026-11-15
+  - 删除：SUNY College of Environmental Science & Forestry｜RD｜原为 2027-01-15
+  - 删除：SUNY College of Technology at Canton｜RD｜原为 Rolling
+  - 删除：Saint Joseph's College of Maine｜EA｜原为 2026-11-15
+  - 删除：Saint Joseph's College of Maine｜RD｜原为 Rolling
+  - 删除：Saint Louis University- Madrid｜RD｜原为 Rolling
+  - 删除：Saint Mary's College of California｜EA｜原为 2026-11-01
+  - 删除：Saint Mary's College of California｜RD｜原为 2027-01-15
+  - 删除：Saint Mary's College, Notre Dame, Indiana｜EA｜原为 2026-11-15
+  - 删除：Saint Mary's College, Notre Dame, Indiana｜ED｜原为 2026-11-15
+  - 删除：Saint Mary's College, Notre Dame, Indiana｜RD｜原为 2027-02-15
+  - 删除：Saint Mary's University of Minnesota｜RD｜原为 Rolling
+  - 删除：Saint Mary-of-the- Woods College｜RD｜原为 Rolling
+  - 删除：Savannah College of Art and Design｜RD｜原为 Rolling
+  - 删除：School of the Art Institute of Chicago｜EA｜原为 2026-11-15
+  - 删除：School of the Art Institute of Chicago｜RD｜原为 2027-01-15
+  - 删除：Sewanee: The University of the South｜EA｜原为 2026-12-01
+  - 删除：Sewanee: The University of the South｜ED｜原为 2026-11-15
+  - 删除：Sewanee: The University of the South｜EDII｜原为 2027-01-15
+  - 删除：Sewanee: The University of the South｜RD｜原为 2027-02-01
+  - 删除：Shanghai Jiao Tong University Global College｜EA｜原为 2026-11-01
+  - 删除：Shanghai Jiao Tong University Global College｜RD｜原为 Rolling
+  - 删除：Shippensburg University of Pennsylvania｜RD｜原为 Rolling
+  - 删除：Southeast Missouri State University｜RD｜原为 Rolling
+  - 删除：Southern California Institute of Architecture｜ED｜原为 2027-01-15
+  - 删除：Southern California Institute of Architecture｜RD｜原为 Rolling
+  - 删除：Southern Connecticut State University｜RD｜原为 Rolling
+  - 删除：Southern Illinois University Carbondale｜RD｜原为 Rolling
+  - 删除：Southern Illinois University Edwardsville｜RD｜原为 Rolling
+  - 删除：Southern New Hampshire University｜EA｜原为 2026-11-15
+  - 删除：Southern New Hampshire University｜RD｜原为 Rolling
+  - 删除：Southern University and A&M College｜RD｜原为 2027-07-28
+  - 删除：Southern University at New Orleans (SUNO)｜RD｜原为 Rolling
+  - 删除：St. Joseph's University, New York - Brooklyn Campus｜RD｜原为 Rolling
+  - 删除：St. Joseph's University, New York - Long Island Campus｜RD｜原为 Rolling
+  - 删除：Texas A&M University at Galveston｜RD｜原为 2027-05-01
+  - 删除：Texas A&M University- Corpus Christi｜RD｜原为 2027-07-01
+  - 删除：The American University of Florence｜RD｜原为 2027-06-15
+  - 删除：The Citadel, The Military College of South Carolina｜RD｜原为 2027-07-15
+  - 删除：The University of Alabama in Huntsville｜RD｜原为 Rolling
+  - 删除：The University of Tennessee Knoxville｜EA｜原为 2026-11-01
+  - 删除：The University of Tennessee Knoxville｜RD｜原为 2027-01-05
+  - 删除：The University of Tennessee- Chattanooga｜RD｜原为 Rolling
+  - 删除：The University of Tennessee-Southern｜RD｜原为 Rolling
+  - 删除：The University of Texas at San Antonio｜RD｜原为 Rolling
+  - 删除：The University of Virginia's College at Wise｜RD｜原为 Rolling
+  - 删除：UMBC: University of Maryland, Baltimore County｜EA｜原为 2026-11-01
+  - 删除：UMBC: University of Maryland, Baltimore County｜RD｜原为 2027-02-01
+  - 删除：University of Alabama at Birmingham (UAB)｜RD｜原为 Rolling
+  - 删除：University of Colorado Colorado Springs｜RD｜原为 Rolling
+  - 删除：University of Illinois Urbana-Champaign｜EA｜原为 2026-11-01
+  - 删除：University of Illinois Urbana-Champaign｜RD｜原为 2027-01-05
+  - 删除：University of Maryland Eastern Shore｜RD｜原为 Rolling
+  - 删除：University of Massachusetts Amherst｜EA｜原为 2026-11-05
+  - 删除：University of Massachusetts Amherst｜RD｜原为 2027-01-15
+  - 删除：University of Massachusetts Dartmouth｜EA｜原为 2026-11-15
+  - 删除：University of Massachusetts Dartmouth｜RD｜原为 Rolling
+  - 删除：University of Michigan- Dearborn｜RD｜原为 Rolling
+  - 删除：University of Michigan- Flint｜RD｜原为 Rolling
+  - 删除：University of Missouri- Kansas City｜RD｜原为 Rolling
+  - 删除：University of Nebraska- Lincoln｜RD｜原为 Rolling
+  - 删除：University of Nevada, Las Vegas (UNLV)｜RD｜原为 Rolling
+  - 删除：University of Nevada- Reno｜RD｜原为 2027-04-07
+  - 删除：University of North Carolina Asheville｜EA｜原为 2026-11-01
+  - 删除：University of North Carolina Asheville｜RD｜原为 2027-02-01
+  - 删除：University of North Carolina Greensboro｜EA｜原为 2026-11-01
+  - 删除：University of North Carolina Greensboro｜RD｜原为 2027-03-01
+  - 删除：University of North Carolina Wilmington｜EA｜原为 2026-11-01
+  - 删除：University of North Carolina Wilmington｜RD｜原为 2027-01-15
+  - 删除：University of North Carolina at Chapel Hill｜EA｜原为 2026-10-15
+  - 删除：University of North Carolina at Chapel Hill｜RD｜原为 2027-01-15
+  - 删除：University of North Carolina at Charlotte｜EA｜原为 2026-11-01
+  - 删除：University of North Carolina at Charlotte｜RD｜原为 2027-02-01
+  - 删除：University of North Carolina at Pembroke｜RD｜原为 2027-03-01
+  - 删除：University of Saint Francis-Fort Wayne Indiana｜RD｜原为 Rolling
+  - 删除：University of Science and Arts of Oklahoma｜RD｜原为 2027-07-01
+  - 删除：University of South Carolina Columbia｜EA｜原为 2026-10-15
+  - 删除：University of South Carolina Columbia｜RD｜原为 2026-12-01
+  - 删除：University of South Carolina Upstate｜RD｜原为 Rolling
+  - 删除：University of Wisconsin - River Falls｜RD｜原为 Rolling
+  - 删除：University of Wisconsin- Eau Claire｜RD｜原为 Rolling
+  - 删除：University of Wisconsin- Madison｜EA｜原为 2026-11-01
+  - 删除：University of Wisconsin- Madison｜RD｜原为 2027-01-15
+  - 删除：University of Wisconsin- Milwaukee｜RD｜原为 Rolling
+  - 删除：University of Wisconsin- Stevens Point｜RD｜原为 Rolling
+  - 删除：University of Wisconsin- Stout Polytechnic｜RD｜原为 Rolling
+  - 删除：University of Wisconsin- Whitewater｜RD｜原为 Rolling
+  - 删除：University of the District of Columbia｜RD｜原为 2027-07-26
+  - 删除：University of the Highlands and Islands｜RD｜原为 2027-06-01
+  - 删除：University of the West of England (UWE), Bristol｜RD｜原为 Rolling
+  - 删除：Vanguard University of Southern California｜EA｜原为 2026-12-01
+  - 删除：Vanguard University of Southern California｜EAII｜原为 2027-01-15
+  - 删除：Vanguard University of Southern California｜RD｜原为 2027-03-02
+  - 删除：Vaughn College of Aeronautics and Technology｜RD｜原为 Rolling
+  - 删除：Wake Technical Community College｜RD｜原为 2027-03-05
+  - 删除：West Chester University of Pennsylvania｜RD｜原为 Rolling
+  - 删除：Western Connecticut State University｜RD｜原为 Rolling
+  - 删除：Westminster College (Pennsylvania)｜EA｜原为 2026-12-15
+  - 删除：Westminster College (Pennsylvania)｜ED｜原为 2026-11-01
+  - 删除：Westminster College (Pennsylvania)｜RD｜原为 Rolling
+  - 删除：Woodbury University – now University of Redlands, Los Angeles｜EA｜原为 2026-11-01
+  - 删除：Woodbury University – now University of Redlands, Los Angeles｜EAII｜原为 2026-12-01
+  - 删除：Woodbury University – now University of Redlands, Los Angeles｜RD｜原为 2027-01-15
+  - **日期改动**：College of Wooster｜EA｜2026-11-01 → 2026-11-07
+  - **日期改动**：College of Wooster｜ED｜2026-11-01 → 2026-11-07
+  - **日期改动**：Emerson College｜EA｜2026-11-01 → 2026-11-07
+  - **日期改动**：Emerson College｜ED｜2026-11-01 → 2026-11-07
+  - **日期改动**：Fordham University｜EA｜2026-11-01 → 2026-11-08
+  - **日期改动**：Fordham University｜ED｜2026-11-01 → 2026-11-08
+  - **日期改动**：Georgia State University｜EA｜2026-11-15 → 2026-11-19
+  - **日期改动**：Illinois Institute of Technology｜EA｜2026-11-15 → 2026-12-15
+  - **日期改动**：Ithaca College｜EA｜2026-12-01 → 2026-12-15
+  - **日期改动**：Muhlenberg College｜EA｜2026-12-01 → 2027-01-11
+  - **日期改动**：Otis College of Art and Design｜EA｜2026-12-05 → 2026-12-01
+  - **日期改动**：Reed College｜EA｜2026-11-01 → 2026-11-15
+  - **日期改动**：Reed College｜ED｜2026-11-01 → 2026-11-15
+  - **日期改动**：Rensselaer Polytechnic Institute｜EA｜2026-12-01 → 2026-12-07
+  - **日期改动**：Rensselaer Polytechnic Institute｜ED｜2026-11-01 → 2026-11-06
+  - **日期改动**：Rutgers University｜RD｜2027-07-01 → 2026-12-01
+  - **日期改动**：SUNY Maritime College｜EA｜2026-11-15 → 2026-12-01
+  - **日期改动**：Saint Michael's College｜RD｜Rolling → 2027-05-01
+  - **日期改动**：Siena University｜EA｜2026-10-15 → 2026-12-15
+  - **日期改动**：Stevens Institute of Technology｜EA｜2026-12-01 → 2026-12-04
+  - **日期改动**：Stevens Institute of Technology｜ED｜2026-11-15 → 2026-11-17
+  - **日期改动**：The University of Arizona｜EA｜2026-11-01 → 2026-11-08
+  - **日期改动**：The University of Texas at Austin｜RD｜2026-12-01 → 2026-12-07
+  - **日期改动**：University of Washington｜RD｜2026-11-15 → 2026-12-01
+  - **日期改动**：University of the Pacific｜EA｜2026-11-15 → 2026-11-20
+  - **日期改动**：Ursinus College｜EA｜2026-11-10 → 2026-11-08
+  - **日期改动**：Widener University｜EA｜2026-11-01 → 2026-11-02
+  - **日期改动**：Williams College｜RD｜2027-01-05 → 2027-01-04
+- UCAS 1 月截止日：日期没有变化。
+- 帝国理工截止日页（UCAS 日期参照）：日期没有变化。
+- 香港大学 HKU：网页没有变化。
+- 香港中文大学 CUHK：日期没有变化。
+- 香港科技大学 HKUST：日期没有变化。
+- 香港理工大学 PolyU：日期没有变化。
+- 香港城市大学 CityU：网页没有变化。
+- 香港浸会大学 HKBU：日期没有变化。（页面上读不到日期，需要人工定期查看）
+- 岭南大学 Lingnan：日期没有变化。
+- 香港教育大学 EdUHK：日期没有变化。
+- University of Sydney：日期没有变化。
+- UNSW Sydney：日期没有变化。
+- Australian National University：日期没有变化。
+- University of Queensland：日期没有变化。
+- University of Western Australia：日期没有变化。
+- University of Melbourne：这次没抓到（HTTPError 403）。旧数据未改动，这个网站拒绝程序访问的话需要人工定期查看。
+- Monash University：这次没抓到（HTTPError 403）。旧数据未改动，这个网站拒绝程序访问的话需要人工定期查看。
+- Adelaide University：日期没有变化。（页面上读不到日期，需要人工定期查看）
+
 ## 2026-11-30T04:45Z
 
 - Common App 要求总表：文件没有变化，跳过。
